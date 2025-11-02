@@ -1,3 +1,4 @@
+// lib/supabase-client.ts
 import { createBrowserClient } from "@supabase/ssr"
 
 let instance: ReturnType<typeof createBrowserClient> | null = null
@@ -9,3 +10,4 @@ export const getSupabaseClient = () => {
 
   return instance
 }
+console.log("✅ Supabase Connected:", process.env.NEXT_PUBLIC_SUPABASE_URL)
